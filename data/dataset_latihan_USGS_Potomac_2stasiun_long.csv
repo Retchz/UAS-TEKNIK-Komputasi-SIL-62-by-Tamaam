@@ -1,0 +1,243 @@
+site_no,tanggal,debit_cfs,nama_stasiun,latitude,longitude,role,phase
+01638500,2025-12-01,1830,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-02,1870,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-03,1990,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-04,1960,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-05,1910,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-06,1880,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-07,1850,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-08,1830,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-09,1780,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-10,1700,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-11,1700,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-12,1620,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-13,1550,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-14,1550,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-15,1220,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-16,1310,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-17,1120,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-18,1440,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-19,1840,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-20,1940,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-21,2010,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-22,2100,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-23,2330,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-24,2920,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-25,2790,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-26,2470,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-27,2270,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-28,2180,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-29,2170,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-30,2130,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2025-12-31,2170,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-01,2090,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-02,1950,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-03,1780,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-04,1700,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-05,1730,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-06,1820,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-07,1810,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-08,1670,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-09,1620,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-10,1710,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-11,1840,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-12,2220,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-13,2390,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-14,2630,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-15,3620,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-16,3320,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-17,2860,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-18,2720,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,pre_spill_baseline
+01638500,2026-01-19,2530,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,active_release
+01638500,2026-01-20,2090,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,active_release
+01638500,2026-01-21,1570,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,active_release
+01638500,2026-01-22,1720,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,active_release
+01638500,2026-01-23,1720,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,active_release
+01638500,2026-01-24,1680,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,active_release
+01638500,2026-01-25,1190,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-01-26,1260,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-01-27,1320,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-01-28,1330,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-01-29,1420,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-01-30,1530,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-01-31,1490,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-01,1430,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-02,1640,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-03,1610,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-04,1450,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-05,1380,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-06,1430,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-07,1420,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-08,1410,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-09,1400,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-10,1330,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-11,1310,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-12,1280,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-13,1320,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-14,1440,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-15,2000,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-16,3590,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-17,4840,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-18,6470,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-19,11000,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-20,12500,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-21,25200,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-22,28100,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-23,23300,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-24,18600,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-25,14900,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-26,11900,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-27,10000,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-02-28,8640,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-03-01,7690,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-03-02,6990,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-03-03,6590,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-03-04,6530,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-03-05,6620,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-03-06,7670,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-03-07,12300,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-03-08,17300,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-03-09,16800,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-03-10,14600,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-03-11,12500,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-03-12,11000,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-03-13,10700,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-03-14,10700,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,bypass_period
+01638500,2026-03-15,9940,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-16,9210,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-17,10000,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-18,10700,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-19,11200,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-20,10500,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-21,9750,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-22,9170,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-23,8680,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-24,8280,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-25,8080,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-26,7770,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-27,7340,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-28,7320,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-29,8130,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-30,8340,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01638500,2026-03-31,7590,"Potomac River at Point of Rocks, MD",39.273583,-77.543111,upstream_control,post_recovery
+01646500,2025-12-01,2120,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-02,2340,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-03,2690,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-04,2670,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-05,2560,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-06,2450,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-07,2290,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-08,2110,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-09,2130,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-10,2060,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-11,1930,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-12,1860,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-13,1820,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-14,1690,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-15,1540,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-16,1420,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-17,1470,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-18,1410,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-19,1870,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-20,2220,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-21,2330,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-22,2520,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-23,2510,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-24,2590,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-25,3150,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-26,3100,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-27,2770,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-28,2510,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-29,2380,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-30,2310,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2025-12-31,2200,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-01,2260,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-02,2250,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-03,2100,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-04,1950,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-05,1840,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-06,1850,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-07,2010,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-08,1980,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-09,1840,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-10,2120,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-11,2970,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-12,2470,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-13,2660,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-14,2770,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-15,2980,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-16,3810,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-17,3650,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-18,3170,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,pre_spill_baseline
+01646500,2026-01-19,2990,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,active_release
+01646500,2026-01-20,2700,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,active_release
+01646500,2026-01-21,2170,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,active_release
+01646500,2026-01-22,2200,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,active_release
+01646500,2026-01-23,2110,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,active_release
+01646500,2026-01-24,1480,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,active_release
+01646500,2026-01-25,1360,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-01-26,720,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-01-27,643,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-01-28,1100,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-01-29,1510,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-01-30,1630,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-01-31,1770,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-01,1840,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-02,1790,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-03,1710,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-04,1580,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-05,1560,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-06,1500,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-07,1470,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-08,1470,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-09,1300,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-10,1380,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-11,1430,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-12,1580,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-13,1670,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-14,1820,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-15,2260,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-16,4540,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-17,6320,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-18,7540,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-19,10100,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-20,15500,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-21,23200,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-22,31600,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-23,28400,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-24,22800,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-25,17900,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-26,14400,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-27,12200,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-02-28,10600,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-03-01,9290,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-03-02,8310,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-03-03,7750,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-03-04,7800,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-03-05,7780,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-03-06,8780,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-03-07,12600,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-03-08,16300,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-03-09,18000,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-03-10,16100,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-03-11,14100,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-03-12,13000,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-03-13,12700,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-03-14,12300,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,bypass_period
+01646500,2026-03-15,11400,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-16,12100,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-17,14500,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-18,15600,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-19,13400,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-20,12600,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-21,11900,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-22,11000,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-23,10300,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-24,9680,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-25,9390,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-26,8990,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-27,8530,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-28,8270,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-29,8460,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-30,9150,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
+01646500,2026-03-31,8840,"Potomac River near Washington, DC, Little Falls Pump Station",38.949778,-77.127639,near_spill,post_recovery
