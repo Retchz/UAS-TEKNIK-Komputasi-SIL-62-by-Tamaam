@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UAS Teknik Komputasi</title>
+<meta name="claude:search" content="Situs belajar interaktif untuk UAS praktikum Teknik Komputasi: materi tiap pertemuan kuliah dan praktikum dijelaskan dari nol, cheatsheet kode Python (pandas, NumPy, Matplotlib, SciPy), kartu hafalan kode, kuis latihan dengan pembahasan, prediksi skema soal, dan notebook studi kasus lengkap dengan output asli. Tampilannya bertema stasiun pengukur debit sungai dengan hidrograf sebagai peta belajar. Mirip buku catatan belajar atau study guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#beranda" aria-label="Beranda">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="8" fill="#0a5c6b"/><path d="M5 22c4-6 7 2 11-5s7-6 11-3v9H5z" fill="#7de3df"/><circle cx="16" cy="17" r="3" fill="#ff5d3a"/></svg>
+      Tekkom UAS
+    </a>
+    <nav class="nav" id="nav" aria-label="Menu utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#materi">Materi</a>
+      <a href="#cheatsheet">Cheatsheet</a>
+      <a href="#hafalan">Hafalan kode</a>
+      <a href="#latihan">Latihan soal</a>
+      <a href="#prediksi">Prediksi UAS</a>
+      <a href="#kode">Kode UAS</a>
+    </nav>
+    <div class="cari">
+      <input id="q" type="search" placeholder="Cari: resample, IQR, windrose…" aria-label="Cari materi dan kode" autocomplete="off">
+      <div class="hasil" id="hasil" role="listbox"></div>
+    </div>
+  </div>
+</header>
+<main id="app"><div class="wrap band"><h1>Memuat materi UAS Teknik Komputasi…</h1><p>Jika halaman ini tidak berubah, pastikan folder <code>assets/</code> ikut terunggah.</p></div></main>
+<footer><div class="wrap band">
+  <p>Disusun dari modul praktikum P1–P7, modul kuliah 02/03/04/07 dan slide Pengantar Colab mata kuliah Teknik Komputasi, serta dataset praktikum yang diberikan. Semua angka hasil di situs ini berasal dari menjalankan notebook studi kasus pada dataset tersebut. Dataset P4, P6, P7 adalah data sintetis untuk pembelajaran.</p>
+  <p>Progres (materi yang sudah dipahami, kartu hafal, skor kuis) tersimpan di browser ini saja.</p>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/materi.js"></script>
+<script src="assets/soal.js"></script>
+<script src="assets/cheat.js"></script>
+<script src="assets/prediksi.js"></script>
+<script src="assets/cases.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
